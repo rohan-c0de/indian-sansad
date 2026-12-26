@@ -1,8 +1,8 @@
 {
-  "last_attempted": "2026-12-25T10:30:51Z",
+  "last_attempted": "2026-12-26T10:10:20Z",
   "refresh_outcome": "success",
   "previous_snapshot_checkout": "success",
-  "run_id": "51762795461",
+  "run_id": "51925009189",
   "note": "Keep-alive against the 60-day scheduled-workflow disable rule.",
   "why_main": "Whether a push to a non-default branch counts as",
   "why_main_cont": "repository activity is UNVERIFIED; FR-009 does not rest on it."
