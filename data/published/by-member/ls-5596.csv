@@ -1,0 +1,6 @@
+question_id,house,session,date,type,subject,ministry_id,asking_members,resolution_status,source_record_ref,last_refreshed
+lok-sabha/18/9/unstarred/1497,lok-sabha,lok-sabha/18/9,2026-12-30,UNSTARRED,Coal Blocks Auction,coal,ls-5596,resolved,/api_ls/question/qetFilteredQuestionsAns#lok-sabha/18/9/unstarred/1497,2027-01-02
+lok-sabha/18/9/unstarred/1445,lok-sabha,lok-sabha/18/9,2026-12-30,UNSTARRED,e-KYC of Ration Card Holders,consumer-affairs-food-and-public-distribution,ls-5596|ls-5603|ls-5699,resolved,/api_ls/question/qetFilteredQuestionsAns#lok-sabha/18/9/unstarred/1445,2027-01-02
+lok-sabha/18/8/unstarred/3139,lok-sabha,lok-sabha/18/8,2026-08-06,UNSTARRED,"Schemes for the Development of STs in Alipurduar, West Bengal",tribal-affairs,ls-5596,resolved,/api_ls/question/qetFilteredQuestionsAns#lok-sabha/18/8/unstarred/3139,2027-01-02
+lok-sabha/18/4/unstarred/1319,lok-sabha,lok-sabha/18/4,2025-02-11,UNSTARRED,Status of Tea Gardens in India,commerce-and-industry,ls-5596,resolved,/api_ls/question/qetFilteredQuestionsAns#lok-sabha/18/4/unstarred/1319,2027-01-02
+lok-sabha/18/3/unstarred/3374,lok-sabha,lok-sabha/18/3,2024-12-16,UNSTARRED,Non deposit of EPF Contribution by Tea Garden Owners,labour-and-employment,ls-5596,resolved,/api_ls/question/qetFilteredQuestionsAns#lok-sabha/18/3/unstarred/3374,2027-01-02
